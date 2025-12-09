@@ -2,7 +2,7 @@
 
 A visually stunning glassmorphism SaaS landing page with a Trust-Blue palette, featuring a hero section, value proposition, feature grid (3–5 glass cards), CTA banner, and footer. Built on React with shadcn/ui and Tailwind CSS, it prioritizes visual polish through layered translucent panels, subtle depth with soft/glow shadows, smooth micro-interactions, and carefully tuned typography and spacing.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/tain03/glasstrust-saas-landing-glassmorphism)
 
 ## Features
 
@@ -37,7 +37,7 @@ The project uses a lightweight setup without heavy dependencies, ensuring fast l
 
 To get started immediately, deploy to Cloudflare Workers with one click:
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/tain03/glasstrust-saas-landing-glassmorphism)
 
 ## Installation
 
@@ -129,7 +129,7 @@ Deploy to Cloudflare Workers for global edge delivery, static asset serving, and
 
 For one-click deployment:
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/tain03/glasstrust-saas-landing-glassmorphism)
 
 ### Custom Domain
 
